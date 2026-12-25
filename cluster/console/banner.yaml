@@ -1,0 +1,9 @@
+apiVersion: console.openshift.io/v1
+kind: ConsoleNotification
+metadata:
+  name: gitops-banner
+spec:
+  text: This cluster is managed with Git. Please don't change it by hand.
+  location: BannerTop
+  color: "#ffffff"
+  backgroundColor: "#0066cc"

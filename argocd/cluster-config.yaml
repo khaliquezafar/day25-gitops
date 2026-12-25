@@ -1,0 +1,16 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: cluster-config
+  namespace: openshift-gitops
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/khaliquezafar/day25-gitops.git
+    targetRevision: main
+    path: cluster
+    directory: {recurse: true}
+  destination:
+    server: https://kubernetes.default.svc
+  syncPolicy:
+    automated: {selfHeal: true}
