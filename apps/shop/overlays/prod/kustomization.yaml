@@ -2,4 +2,4 @@ resources:
   - ../../base
 configMapGenerator:
   - name: page
-    literals: ["index.html=Shop version 1 in prod"]
+    literals: ["index.html=Shop version 2 in prod"]
