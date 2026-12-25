@@ -1,0 +1,13 @@
+---
+apiVersion: bitnami.com/v1alpha1
+kind: SealedSecret
+metadata:
+  name: db
+  namespace: shop-prod
+spec:
+  encryptedData:
+    password: AgCLUth2FxGnzzI7dF5jRryFdO2XqJ4wMe2K/Uxfv7Ud2LAyTteLWIEip58iAtWLe/PyB0omBLYdcCyMQ23+TpY0KzG3yWzeeAz/3nsxhVvQTnsanHui9/81IeLE5sa/lVKj+xWXykgOafk7mCo1hUaUdHbL4SydbQOAfRPqqwutoHiGbYjLvnOq8Vx3ue6/ONMBPqiOACQLAG4cffI2106DYPLqMLjdonDfqwOLpqNQtbQG7XWEWvkW5vXKQTqsm8LANGhi9VS90lc/ak5pl026MLR6jJyiYjeczCdlCrhFvW2ecdg/8Axz8xapCa4LloeBuWKuUZqAPYLKOinD8Rwk5vPIHqsWv36TlKhP63deI1jGjbnLwOCFbwDjAUlFfoCepHSevs6oG8gHTAxYIPiTHDk5yI6t4ULVKI5znTDFipCC96JZBrjI1a+zE59Gluu6vztvyRNMpA8S/iyMfbykkFeMuzOWTM+/gqYfTtNzw1yg85BNE4WnGXkL4eWVX05gBrXPAROKQxXxvwrOETNnk78NUk+UeEVnBVwC8Ebr3PhLVGuOh1ztKjdBRGDmWDZvyuQ6K92BmwMRO1Wpmvez6L5eEtYn+uOVHnO5I2mJDa6yi8hcgifk7+5mqXS+UWsEpNK4PX5424qOkZqmuxlPQzDpDSMTXGFb1JNiAcqlU8wvR98exfLLLasFcAj1Bpqk6m3Fg29n1OEMBJQ=
+  template:
+    metadata:
+      name: db
+      namespace: shop-prod

@@ -1,5 +1,6 @@
 resources:
   - ../../base
+  - db-sealed.yaml
 configMapGenerator:
   - name: page
     literals: ["index.html=Shop version 1 in prod"]
